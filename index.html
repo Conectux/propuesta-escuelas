@@ -222,7 +222,8 @@
       border-radius: 20px;
       overflow: hidden;
     }
-    .summary-table { width: 100%; border-collapse: collapse; }
+    .table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+    .summary-table { width: 100%; min-width: 480px; border-collapse: collapse; }
     .summary-table thead th {
       background: rgba(161,0,255,0.07);
       padding: 16px 28px;
@@ -382,11 +383,28 @@
     .footer-logo { font-size: 18px; font-weight: 900; display: flex; align-items: center; gap: 7px; }
     .footer-copy { font-size: 14px; color: rgba(100,100,132,0.9); }
 
-    @media (max-width: 600px) {
-      section { padding: 60px 24px; }
-      .hero { padding: 120px 24px 80px; }
-      .navbar { padding: 0 24px; }
-      footer { padding: 28px 24px; }
+    @media (max-width: 760px) {
+      .web-inner { padding: 30px 24px; gap: 28px; }
+      .web-pricing { padding: 22px 18px; }
+    }
+
+    @media (max-width: 640px) {
+      section { padding: 52px 20px; }
+      .hero { padding: 108px 20px 64px; }
+      .navbar { padding: 0 20px; }
+      .section-header { margin-bottom: 34px; }
+      .section-sub { font-size: 16px; }
+      .school-card { padding: 26px 22px; }
+      .summary-table thead th { padding: 12px 16px; font-size: 12px; }
+      .summary-table tbody td { padding: 14px 16px; font-size: 15px; }
+      .summary-total { padding: 20px 22px; }
+      .summary-total > div { text-align: left; }
+      .summary-total > div > div { justify-content: flex-start !important; }
+      .note-box { padding: 16px 18px; gap: 10px; }
+      .note-box p { font-size: 14px; }
+      .closing { padding: 40px 24px; }
+      .closing-title { font-size: 1.4rem; }
+      footer { padding: 24px 20px; flex-direction: column; align-items: flex-start; gap: 10px; }
     }
   </style>
 </head>
@@ -542,33 +560,35 @@
     </div>
 
     <div class="summary-wrap">
-      <table class="summary-table">
-        <thead>
-          <tr>
-            <th>Concepto</th>
-            <th style="text-align:right">Valor</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="td-name">Plataforma de Oportunidades – Fase 1
-              <span class="td-sub">Panel de administración, página de ventas y sistema de pagos</span>
-            </td>
-            <td class="td-price">
-              <div style="font-size:22px;font-weight:700;color:rgba(200,200,220,0.55);text-decoration:line-through;margin-bottom:4px;-webkit-text-fill-color:rgba(200,200,220,0.55);">$9.500.000</div>
-              <span style="font-size:20px;">$7.500.000</span>
-            </td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="table-scroll">
+        <table class="summary-table">
+          <thead>
+            <tr>
+              <th>Concepto</th>
+              <th style="text-align:right">Valor</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="td-name">Plataforma de Oportunidades – Fase 1
+                <span class="td-sub">Panel de administración, página de ventas y sistema de pagos</span>
+              </td>
+              <td class="td-price">
+                <div style="font-size:clamp(16px,4.5vw,22px);font-weight:700;color:rgba(200,200,220,0.55);text-decoration:line-through;margin-bottom:4px;-webkit-text-fill-color:rgba(200,200,220,0.55);">$9.500.000</div>
+                <span style="font-size:clamp(16px,4vw,20px);">$7.500.000</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
       <div class="summary-total">
         <span class="total-label">Total Fase 1</span>
         <div style="text-align:right;">
-          <div style="display:flex;align-items:baseline;gap:10px;justify-content:flex-end;margin-bottom:4px;">
-            <span style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);">Precio normal</span>
-            <span style="font-size:1.8rem;font-weight:900;color:rgba(200,200,220,0.5);text-decoration:line-through;letter-spacing:-1px;">$9.500.000</span>
+          <div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 10px;justify-content:flex-end;margin-bottom:4px;">
+            <span style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);white-space:nowrap;">Precio normal</span>
+            <span style="font-size:clamp(1.3rem,6vw,1.8rem);font-weight:900;color:rgba(200,200,220,0.5);text-decoration:line-through;letter-spacing:-1px;">$9.500.000</span>
           </div>
-          <span class="total-amount">$7.500.000</span>
+          <span class="total-amount" style="font-size:clamp(1.8rem,8vw,2.3rem);">$7.500.000</span>
           <span class="total-currency">COP · pago único</span>
         </div>
       </div>
@@ -621,45 +641,47 @@
     <div style="height:28px;"></div>
 
     <div class="summary-wrap">
-      <table class="summary-table">
-        <thead>
-          <tr>
-            <th>Otras opciones</th>
-            <th>Riesgo de que congelen tu dinero</th>
-            <th style="text-align:right">Comisión aproximada</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="td-name">ePayco
-              <span class="td-sub">Buena opción, pero revisa las tarifas si vendes paquetes baratos: en pagos por PSE menores a $60.000 cobra $2.000 + IVA fijo adicional.</span>
-            </td>
-            <td style="font-size:15px;color:var(--muted);">Medio</td>
-            <td class="td-price">2,68% – 3,29%</td>
-          </tr>
-          <tr>
-            <td class="td-name">Mercado Pago
-              <span class="td-sub">La más rápida de activar y con el mejor soporte, pero es la que más reportes tiene de congelar fondos sin aviso. Recomendada solo como respaldo, no como principal.</span>
-            </td>
-            <td style="font-size:15px;color:#e8907a;">Alto ⚠️</td>
-            <td class="td-price">2,79% – 3,29%</td>
-          </tr>
-          <tr>
-            <td class="td-name">Bold
-              <span class="td-sub">Opción válida y de bajo riesgo, pero no publican tarifa fija: hay que pedirles cotización directa. Es una empresa más pequeña que las anteriores.</span>
-            </td>
-            <td style="font-size:15px;color:var(--muted);">Bajo-medio</td>
-            <td class="td-price">A cotizar</td>
-          </tr>
-          <tr>
-            <td class="td-name">PayU
-              <span class="td-sub">Solo vale la pena considerarla más adelante, si el volumen de ventas crece y quieres negociar una tarifa especial.</span>
-            </td>
-            <td style="font-size:15px;color:var(--muted);">Medio</td>
-            <td class="td-price">~2,99%</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="table-scroll">
+        <table class="summary-table">
+          <thead>
+            <tr>
+              <th>Otras opciones</th>
+              <th>Riesgo de bloqueo</th>
+              <th style="text-align:right">Comisión aprox.</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="td-name">ePayco
+                <span class="td-sub">Buena opción, pero revisa las tarifas si vendes paquetes baratos: en pagos por PSE menores a $60.000 cobra $2.000 + IVA fijo adicional.</span>
+              </td>
+              <td style="font-size:15px;color:var(--muted);">Medio</td>
+              <td class="td-price">2,68% – 3,29%</td>
+            </tr>
+            <tr>
+              <td class="td-name">Mercado Pago
+                <span class="td-sub">La más rápida de activar y con el mejor soporte, pero es la que más reportes tiene de congelar fondos sin aviso. Recomendada solo como respaldo, no como principal.</span>
+              </td>
+              <td style="font-size:15px;color:#e8907a;">Alto ⚠️</td>
+              <td class="td-price">2,79% – 3,29%</td>
+            </tr>
+            <tr>
+              <td class="td-name">Bold
+                <span class="td-sub">Opción válida y de bajo riesgo, pero no publican tarifa fija: hay que pedirles cotización directa. Es una empresa más pequeña que las anteriores.</span>
+              </td>
+              <td style="font-size:15px;color:var(--muted);">Bajo-medio</td>
+              <td class="td-price">A cotizar</td>
+            </tr>
+            <tr>
+              <td class="td-name">PayU
+                <span class="td-sub">Solo vale la pena considerarla más adelante, si el volumen de ventas crece y quieres negociar una tarifa especial.</span>
+              </td>
+              <td style="font-size:15px;color:var(--muted);">Medio</td>
+              <td class="td-price">~2,99%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </div>
 
     <div class="note-box">
@@ -708,32 +730,34 @@
     </div>
 
     <div class="summary-wrap">
-      <table class="summary-table">
-        <thead>
-          <tr>
-            <th>Plan</th>
-            <th>Qué te da</th>
-            <th style="text-align:right">Precio</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="td-name">Free</td>
-            <td style="font-size:15px;color:var(--muted);">Hasta 3.000 correos al mes, con un máximo de 100 correos por día</td>
-            <td class="td-price">US$0/mes</td>
-          </tr>
-          <tr>
-            <td class="td-name">Pro</td>
-            <td style="font-size:15px;color:var(--muted);">Hasta 50.000 correos al mes, sin límite diario</td>
-            <td class="td-price">US$20/mes</td>
-          </tr>
-          <tr>
-            <td class="td-name">Pro 100k</td>
-            <td style="font-size:15px;color:var(--muted);">Hasta 100.000 correos al mes, sin límite diario</td>
-            <td class="td-price">US$35/mes</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="table-scroll">
+        <table class="summary-table">
+          <thead>
+            <tr>
+              <th>Plan</th>
+              <th>Qué te da</th>
+              <th style="text-align:right">Precio</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="td-name">Free</td>
+              <td style="font-size:15px;color:var(--muted);">Hasta 3.000 correos al mes, con un máximo de 100 correos por día</td>
+              <td class="td-price">US$0/mes</td>
+            </tr>
+            <tr>
+              <td class="td-name">Pro</td>
+              <td style="font-size:15px;color:var(--muted);">Hasta 50.000 correos al mes, sin límite diario</td>
+              <td class="td-price">US$20/mes</td>
+            </tr>
+            <tr>
+              <td class="td-name">Pro 100k</td>
+              <td style="font-size:15px;color:var(--muted);">Hasta 100.000 correos al mes, sin límite diario</td>
+              <td class="td-price">US$35/mes</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </div>
 
     <div class="note-box">
@@ -755,32 +779,34 @@
     </div>
 
     <div class="summary-wrap">
-      <table class="summary-table">
-        <thead>
-          <tr>
-            <th>Plan</th>
-            <th>Qué te da</th>
-            <th style="text-align:right">Precio</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td class="td-name">Free</td>
-            <td style="font-size:15px;color:var(--muted);">Protección básica contra ataques, tu página carga rápido y tiene el candado de seguridad (https)</td>
-            <td class="td-price">US$0/mes</td>
-          </tr>
-          <tr>
-            <td class="td-name">Pro</td>
-            <td style="font-size:15px;color:var(--muted);">Todo lo del plan Free, además de que las fotos de tu página cargan más rápido</td>
-            <td class="td-price">US$20/mes</td>
-          </tr>
-          <tr>
-            <td class="td-name">Business</td>
-            <td style="font-size:15px;color:var(--muted);">Todo lo del plan Pro, además de mayor seguridad para los pagos con tarjeta y garantía de que tu página esté siempre disponible</td>
-            <td class="td-price">US$200/mes</td>
-          </tr>
-        </tbody>
-      </table>
+      <div class="table-scroll">
+        <table class="summary-table">
+          <thead>
+            <tr>
+              <th>Plan</th>
+              <th>Qué te da</th>
+              <th style="text-align:right">Precio</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="td-name">Free</td>
+              <td style="font-size:15px;color:var(--muted);">Protección básica contra ataques, tu página carga rápido y tiene el candado de seguridad (https)</td>
+              <td class="td-price">US$0/mes</td>
+            </tr>
+            <tr>
+              <td class="td-name">Pro</td>
+              <td style="font-size:15px;color:var(--muted);">Todo lo del plan Free, además de que las fotos de tu página cargan más rápido</td>
+              <td class="td-price">US$20/mes</td>
+            </tr>
+            <tr>
+              <td class="td-name">Business</td>
+              <td style="font-size:15px;color:var(--muted);">Todo lo del plan Pro, además de mayor seguridad para los pagos con tarjeta y garantía de que tu página esté siempre disponible</td>
+              <td class="td-price">US$200/mes</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </div>
 
     <div class="note-box">
