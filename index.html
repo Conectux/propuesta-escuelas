@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Propuesta Comercial – Conectux</title>
+  <title>Cotización – Plataforma de Oportunidades</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet" />
@@ -13,6 +13,7 @@
       font-family: 'Roboto', sans-serif;
       background: #09090f;
       color: #fff;
+      font-size: 17px;
       -webkit-font-smoothing: antialiased;
       overflow-x: hidden;
     }
@@ -22,7 +23,7 @@
       --purple-dk: #7b00cc;
       --cyan:      #00d4ff;
       --green:     #4ade80;
-      --muted:     rgba(160,160,184,0.85);
+      --muted:     rgba(175,175,196,0.9);
       --card-bg:   rgba(255,255,255,0.05);
       --card-border: rgba(161,0,255,0.15);
     }
@@ -59,21 +60,6 @@
       background: var(--purple);
       box-shadow: 0 0 10px var(--purple);
     }
-    .print-btn {
-      background: linear-gradient(135deg, var(--purple), var(--purple-dk));
-      color: #fff;
-      border: none;
-      border-radius: 100px;
-      padding: 0 22px;
-      height: 38px;
-      font-family: 'Roboto', sans-serif;
-      font-size: 13px;
-      font-weight: 700;
-      cursor: pointer;
-      box-shadow: 0 4px 18px rgba(161,0,255,0.4);
-      transition: all 0.25s;
-    }
-    .print-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(161,0,255,0.55); }
 
     /* ── Hero ───────────────────────────────────────────────────── */
     .hero {
@@ -96,7 +82,7 @@
       pointer-events: none;
       z-index: 0;
     }
-    .hero-content { position: relative; z-index: 1; max-width: 760px; margin: 0 auto; }
+    .hero-content { position: relative; z-index: 1; max-width: 780px; margin: 0 auto; }
     .badge {
       display: inline-flex;
       align-items: center;
@@ -104,8 +90,8 @@
       background: rgba(161,0,255,0.1);
       border: 1px solid rgba(161,0,255,0.25);
       border-radius: 100px;
-      padding: 6px 16px;
-      font-size: 12px;
+      padding: 7px 18px;
+      font-size: 13px;
       font-weight: 700;
       color: var(--purple-lt);
       letter-spacing: 0.06em;
@@ -127,9 +113,9 @@
       background-clip: text;
     }
     .hero-sub {
-      font-size: 1.1rem;
+      font-size: 1.25rem;
       color: var(--muted);
-      line-height: 1.75;
+      line-height: 1.8;
     }
     .hero-sub strong { color: #fff; }
 
@@ -143,15 +129,15 @@
     .container { max-width: 1100px; margin: 0 auto; }
     .section-header { margin-bottom: 48px; }
     .section-title {
-      font-size: clamp(1.6rem, 3.5vw, 2.4rem);
+      font-size: clamp(1.7rem, 3.5vw, 2.5rem);
       font-weight: 900;
       letter-spacing: -0.5px;
       line-height: 1.15;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
     }
-    .section-sub { font-size: 15px; color: var(--muted); line-height: 1.75; max-width: 560px; }
+    .section-sub { font-size: 18px; color: var(--muted); line-height: 1.8; max-width: 640px; }
 
-    /* ── School cards ───────────────────────────────────────────── */
+    /* ── Module cards ───────────────────────────────────────────── */
     .schools-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -186,19 +172,20 @@
       color: var(--purple-lt);
       margin-bottom: 18px;
     }
-    .school-name { font-size: 1.2rem; font-weight: 900; margin-bottom: 4px; }
-    .school-type { font-size: 13px; color: var(--muted); margin-bottom: 24px; }
+    .school-name { font-size: 1.35rem; font-weight: 900; margin-bottom: 4px; }
+    .school-type { font-size: 15px; color: var(--muted); margin-bottom: 24px; }
 
-    .services-list { list-style: none; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+    .services-list { list-style: none; display: flex; flex-direction: column; gap: 12px; flex: 1; }
     .services-list li {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 10px;
-      font-size: 14px;
+      font-size: 16px;
+      line-height: 1.5;
       color: var(--muted);
     }
     .check {
-      width: 20px; height: 20px;
+      width: 22px; height: 22px;
       border-radius: 50%;
       background: rgba(161,0,255,0.1);
       border: 1px solid rgba(161,0,255,0.25);
@@ -206,7 +193,8 @@
       align-items: center;
       justify-content: center;
       flex-shrink: 0;
-      font-size: 10px;
+      margin-top: 1px;
+      font-size: 11px;
       color: var(--purple-lt);
       font-weight: 900;
     }
@@ -215,9 +203,9 @@
       padding-top: 22px;
       border-top: 1px solid rgba(161,0,255,0.1);
     }
-    .price-label { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; }
+    .price-label { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 5px; }
     .price-amount {
-      font-size: 2rem;
+      font-size: 1.7rem;
       font-weight: 900;
       letter-spacing: -1px;
       background: linear-gradient(135deg, var(--purple-lt), var(--purple));
@@ -225,7 +213,7 @@
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
-    .price-currency { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .price-currency { font-size: 13px; color: var(--muted); margin-top: 2px; }
 
     /* ── Summary ────────────────────────────────────────────────── */
     .summary-wrap {
@@ -237,10 +225,10 @@
     .summary-table { width: 100%; border-collapse: collapse; }
     .summary-table thead th {
       background: rgba(161,0,255,0.07);
-      padding: 14px 28px;
-      font-size: 11px;
+      padding: 16px 28px;
+      font-size: 13px;
       font-weight: 700;
-      letter-spacing: 0.1em;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--muted);
       text-align: left;
@@ -248,8 +236,9 @@
     }
     .summary-table tbody tr { border-bottom: 1px solid rgba(161,0,255,0.07); }
     .summary-table tbody tr:last-child { border-bottom: none; }
-    .summary-table tbody td { padding: 16px 28px; font-size: 15px; }
+    .summary-table tbody td { padding: 18px 28px; font-size: 16px; line-height: 1.55; vertical-align: top; }
     .td-name { font-weight: 700; }
+    .td-sub { display: block; font-size: 14px; font-weight: 400; color: var(--muted); margin-top: 4px; }
     .td-price {
       font-weight: 900;
       text-align: right;
@@ -262,16 +251,16 @@
     .summary-total {
       background: linear-gradient(90deg, rgba(161,0,255,0.1), rgba(0,212,255,0.05));
       border-top: 1px solid rgba(161,0,255,0.2);
-      padding: 22px 28px;
+      padding: 24px 28px;
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
       gap: 12px;
     }
-    .total-label { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
+    .total-label { font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); }
     .total-amount {
-      font-size: 2.2rem;
+      font-size: 2.3rem;
       font-weight: 900;
       letter-spacing: -1px;
       background: linear-gradient(135deg, var(--purple-lt), var(--purple));
@@ -279,22 +268,22 @@
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
-    .total-currency { font-size: 14px; color: var(--muted); margin-left: 6px; }
+    .total-currency { font-size: 15px; color: var(--muted); margin-left: 6px; }
 
     .note-box {
       display: flex;
-      gap: 12px;
+      gap: 14px;
       align-items: flex-start;
       background: rgba(255,200,0,0.05);
       border: 1px solid rgba(255,200,0,0.15);
       border-radius: 12px;
-      padding: 16px 20px;
+      padding: 18px 22px;
       margin-top: 20px;
     }
-    .note-box p { font-size: 13px; color: rgba(200,184,96,0.9); line-height: 1.6; }
+    .note-box p { font-size: 15px; line-height: 1.65; color: rgba(210,196,110,0.95); }
     .note-box p strong { color: #e8d870; }
 
-    /* ── Web add-on ─────────────────────────────────────────────── */
+    /* ── Wide feature card ──────────────────────────────────────── */
     .web-card {
       background: var(--card-bg);
       border: 1px solid var(--card-border);
@@ -309,16 +298,33 @@
       height: 2px;
       background: linear-gradient(90deg, var(--cyan), var(--purple-lt));
     }
+    .web-card.featured::before { background: linear-gradient(90deg, var(--purple), var(--purple-lt)); height: 3px; }
+    .web-card.featured { border-color: rgba(161,0,255,0.35); }
     .web-inner {
       padding: 44px;
       display: grid;
-      grid-template-columns: 1fr 220px;
+      grid-template-columns: 1fr 240px;
       gap: 44px;
       align-items: center;
     }
     @media (max-width: 760px) { .web-inner { grid-template-columns: 1fr; } }
-    .web-title { font-size: 1.4rem; font-weight: 900; letter-spacing: -0.3px; margin-bottom: 12px; }
-    .web-desc { font-size: 15px; color: var(--muted); line-height: 1.75; }
+    .web-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(161,0,255,0.15);
+      border: 1px solid rgba(161,0,255,0.35);
+      color: var(--purple-lt);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 100px;
+      margin-bottom: 14px;
+    }
+    .web-title { font-size: 1.5rem; font-weight: 900; letter-spacing: -0.3px; margin-bottom: 14px; }
+    .web-desc { font-size: 17px; color: var(--muted); line-height: 1.8; }
     .web-pricing {
       text-align: center;
       background: rgba(161,0,255,0.06);
@@ -326,7 +332,7 @@
       border-radius: 14px;
       padding: 28px 20px;
     }
-    .web-per { font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
+    .web-per { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 7px; }
     .web-price {
       font-size: 2rem;
       font-weight: 900;
@@ -336,11 +342,11 @@
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
-    .web-unit { font-size: 12px; color: var(--muted); margin-top: 3px; }
+    .web-unit { font-size: 13px; color: var(--muted); margin-top: 4px; }
     .web-divider { border: none; border-top: 1px solid rgba(161,0,255,0.1); margin: 18px 0; }
-    .web-total-label { font-size: 10px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 5px; }
+    .web-total-label { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px; }
     .web-total {
-      font-size: 1.4rem;
+      font-size: 1.5rem;
       font-weight: 900;
       background: linear-gradient(135deg, var(--cyan), var(--purple-lt));
       -webkit-background-clip: text;
@@ -358,27 +364,9 @@
       position: relative;
       overflow: hidden;
     }
-    .closing-title { font-size: 1.6rem; font-weight: 900; letter-spacing: -0.5px; margin-bottom: 16px; }
-    .closing-text { font-size: 15px; color: var(--muted); line-height: 1.8; max-width: 560px; margin: 0 auto 28px; }
+    .closing-title { font-size: 1.7rem; font-weight: 900; letter-spacing: -0.5px; margin-bottom: 18px; }
+    .closing-text { font-size: 17px; color: var(--muted); line-height: 1.85; max-width: 620px; margin: 0 auto 28px; }
     .closing-text strong { color: var(--purple-lt); }
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      background: linear-gradient(135deg, var(--purple), var(--purple-dk));
-      color: #fff;
-      border: none;
-      border-radius: 100px;
-      padding: 0 30px;
-      height: 52px;
-      font-family: 'Roboto', sans-serif;
-      font-size: 15px;
-      font-weight: 700;
-      cursor: pointer;
-      box-shadow: 0 4px 24px rgba(161,0,255,0.4);
-      transition: all 0.25s;
-      text-decoration: none;
-    }
-    .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 32px rgba(161,0,255,0.55); }
 
     /* ── Footer ─────────────────────────────────────────────────── */
     footer {
@@ -392,7 +380,7 @@
       gap: 16px;
     }
     .footer-logo { font-size: 18px; font-weight: 900; display: flex; align-items: center; gap: 7px; }
-    .footer-copy { font-size: 13px; color: rgba(90,90,120,0.9); }
+    .footer-copy { font-size: 14px; color: rgba(100,100,132,0.9); }
 
     @media (max-width: 600px) {
       section { padding: 60px 24px; }
@@ -425,83 +413,80 @@
   </style>
 
   <div class="hero-content">
-    <div class="badge"><span class="badge-dot"></span>Propuesta Comercial · Mayo 2026</div>
+    <div class="badge"><span class="badge-dot"></span>Cotización · Agosto 2026</div>
     <h1 class="hero-title">
-      Marketing Digital<br />
-      <span class="gradient">para Escuelas de Conducción</span>
+      Plataforma de<br />
+      <span class="gradient">Oportunidades</span>
     </h1>
     <p class="hero-sub">
-      Contenido, redes sociales y pauta digital<br />
-      <strong>enfocados en atraer clientes mes a mes.</strong>
+      Fase 1: la base completa de tu negocio digital.<br />
+      <strong>Un panel para administrar, una página para vender y un sistema para cobrar.</strong>
     </p>
   </div>
 </div>
 
 <!-- ══════════════════════════════════════════
-     PLAN POR ESCUELA
+     QUÉ INCLUYE LA FASE 1
 ══════════════════════════════════════════ -->
 <section class="alt">
   <div class="blob" style="width:500px;height:500px;background:radial-gradient(circle,rgba(161,0,255,0.07) 0%,transparent 65%);top:50%;right:-150px;transform:translateY(-50%);filter:blur(70px);"></div>
   <div class="container" style="position:relative;z-index:1;">
     <div class="section-header">
-      <h2 class="section-title">Plan mensual<br /><span class="gradient">por escuela</span></h2>
-      <p class="section-sub">Lo mismo para cada escuela: una sesión de producción al mes, contenido listo para publicar y pauta administrada en las tres plataformas.</p>
+      <h2 class="section-title">¿Qué incluye<br /><span class="gradient">la Fase 1?</span></h2>
+      <p class="section-sub">Son tres piezas que trabajan juntas: el panel donde tú administras todo, la página donde tus clientes compran, y el sistema que recibe el pago.</p>
     </div>
 
     <div class="schools-grid">
 
-      <!-- Pases.com -->
+      <!-- Control de Usuarios -->
       <div class="school-card">
-        <div class="school-avatar">P</div>
-        <div class="school-name">Pases.com</div>
-        <div class="school-type">Escuela de Conducción</div>
+        <div class="school-avatar">1</div>
+        <div class="school-name">Control de Usuarios</div>
+        <div class="school-type">Tu panel de administración</div>
         <ul class="services-list">
-          <li><span class="check">✓</span> Sesión de contenido mensual</li>
-          <li><span class="check">✓</span> 4 videos + 4 posts</li>
-          <li><span class="check">✓</span> Instagram, Facebook y TikTok</li>
-          <li><span class="check">✓</span> Administración de pauta digital</li>
+          <li><span class="check">✓</span> Registro e inicio de sesión seguro</li>
+          <li><span class="check">✓</span> Accesos separados: tú como administrador y tus vendedores</li>
+          <li><span class="check">✓</span> Organiza tus rifas y controla qué números están disponibles</li>
+          <li><span class="check">✓</span> Reportes de ventas fáciles de entender, al momento</li>
         </ul>
         <div class="school-price">
-          <div class="price-label">Valor mensual</div>
-          <div class="price-amount">$1.300.000</div>
-          <div class="price-currency">COP / mes</div>
+          <div class="price-label">Incluido en</div>
+          <div class="price-amount">Fase 1</div>
         </div>
       </div>
 
-      <!-- CEA del Sur -->
-      <div class="school-card">
-        <div class="school-avatar" style="background:rgba(0,212,255,0.1);border-color:rgba(0,212,255,0.25);color:var(--cyan);">C</div>
-        <div class="school-name">CEA del Sur</div>
-        <div class="school-type">Escuela de Conducción</div>
-        <ul class="services-list">
-          <li><span class="check">✓</span> Sesión de contenido mensual</li>
-          <li><span class="check">✓</span> 4 videos + 4 posts</li>
-          <li><span class="check">✓</span> Instagram, Facebook y TikTok</li>
-          <li><span class="check">✓</span> Administración de pauta digital</li>
-        </ul>
-        <div class="school-price">
-          <div class="price-label">Valor mensual</div>
-          <div class="price-amount">$1.300.000</div>
-          <div class="price-currency">COP / mes</div>
-        </div>
-      </div>
-
-      <!-- Pases.com San Pedro -->
+      <!-- Página de Ventas -->
       <div class="school-card" style="border-color:rgba(161,0,255,0.25);position:relative;">
         <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--purple),var(--purple-lt));border-radius:20px 20px 0 0;"></div>
-        <div class="school-avatar" style="background:rgba(200,75,255,0.12);border-color:rgba(200,75,255,0.3);color:var(--purple-lt);">SP</div>
-        <div class="school-name">Pases.com San Pedro</div>
-        <div class="school-type">Escuela de Conducción</div>
+        <div class="school-avatar" style="background:rgba(200,75,255,0.12);border-color:rgba(200,75,255,0.3);color:var(--purple-lt);">2</div>
+        <div class="school-name">Página de Ventas</div>
+        <div class="school-type">Inspirada en mundosticker.com</div>
         <ul class="services-list">
-          <li><span class="check">✓</span> Sesión de contenido mensual</li>
-          <li><span class="check">✓</span> 4 videos + 4 posts</li>
-          <li><span class="check">✓</span> Instagram, Facebook y TikTok</li>
-          <li><span class="check">✓</span> Administración de pauta digital</li>
+          <li><span class="check">✓</span> Muestra las rifas activas</li>
+          <li><span class="check">✓</span> Tus clientes buscan y eligen sus números fácilmente</li>
+          <li><span class="check">✓</span> Paquetes por cantidad, por ejemplo 10, 20 o 40 números</li>
+          <li><span class="check">✓</span> Se ve bien desde el celular, con disponibilidad en vivo</li>
         </ul>
         <div class="school-price">
-          <div class="price-label">Valor mensual</div>
-          <div class="price-amount">$1.600.000</div>
-          <div class="price-currency">COP / mes</div>
+          <div class="price-label">Incluido en</div>
+          <div class="price-amount">Fase 1</div>
+        </div>
+      </div>
+
+      <!-- Pasarela de Pagos -->
+      <div class="school-card">
+        <div class="school-avatar" style="background:rgba(0,212,255,0.1);border-color:rgba(0,212,255,0.25);color:var(--cyan);">3</div>
+        <div class="school-name">Pasarela de Pagos</div>
+        <div class="school-type">Para recibir el dinero</div>
+        <ul class="services-list">
+          <li><span class="check">✓</span> Tus clientes pagan en línea de forma segura</li>
+          <li><span class="check">✓</span> Confirmación automática apenas alguien compra</li>
+          <li><span class="check">✓</span> El comprador recibe un mensaje confirmando su compra</li>
+          <li><span class="check">✓</span> Ves todos los pagos organizados en tu panel</li>
+        </ul>
+        <div class="school-price">
+          <div class="price-label">Incluido en</div>
+          <div class="price-amount">Fase 1</div>
         </div>
       </div>
 
@@ -510,9 +495,46 @@
 </section>
 
 <!-- ══════════════════════════════════════════
-     RESUMEN ECONÓMICO
+     PREMIO AL MEJOR COMPRADOR
 ══════════════════════════════════════════ -->
 <section>
+  <div class="blob" style="width:500px;height:500px;background:radial-gradient(circle,rgba(0,212,255,0.08) 0%,transparent 65%);top:-100px;left:-150px;filter:blur(70px);"></div>
+  <div class="container" style="position:relative;z-index:1;">
+    <div class="section-header">
+      <h2 class="section-title">Premio al<br /><span class="gradient">mejor comprador</span></h2>
+      <p class="section-sub">Además, la plataforma identifica en tiempo real quién compra más, para poder darle un premio especial.</p>
+    </div>
+
+    <div class="web-card">
+      <div class="web-inner">
+        <div>
+          <div class="web-title">Un marcador que muestra quién va ganando</div>
+          <p class="web-desc">Cada número que alguien compra se suma a su cuenta. La plataforma lleva la cuenta sola, para que al cerrar la rifa sepas exactamente quién compró más y pueda recibir el premio, ya sea en dinero o en un producto.</p>
+          <ul class="services-list" style="margin-top:22px;">
+            <li><span class="check">✓</span> Suma automática de compras por persona</li>
+            <li><span class="check">✓</span> Tabla de posiciones actualizada al momento</li>
+            <li><span class="check">✓</span> El ganador se calcula solo, al cerrar cada rifa</li>
+            <li><span class="check">✓</span> Puedes ver el detalle de cada comprador en tu panel</li>
+          </ul>
+        </div>
+        <div class="web-pricing">
+          <div class="web-per">Premio para</div>
+          <div class="web-price" style="font-size:1.6rem;line-height:1.3;">El mejor<br />comprador</div>
+          <div class="web-unit">En dinero o en producto</div>
+          <hr class="web-divider" />
+          <div class="web-total-label">Valor del premio</div>
+          <div class="web-total">A definir</div>
+          <div class="web-unit" style="margin-top:5px;">Antes de lanzar la página</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     RESUMEN ECONÓMICO
+══════════════════════════════════════════ -->
+<section class="alt">
   <div class="blob" style="width:700px;height:300px;background:radial-gradient(ellipse,rgba(161,0,255,0.08) 0%,transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%);filter:blur(60px);"></div>
   <div class="container" style="position:relative;z-index:1;">
     <div class="section-header">
@@ -523,68 +545,193 @@
       <table class="summary-table">
         <thead>
           <tr>
-            <th>Escuela</th>
-            <th style="text-align:right">Valor mensual</th>
+            <th>Concepto</th>
+            <th style="text-align:right">Valor</th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td class="td-name">Pases.com</td>
-            <td class="td-price">$1.300.000</td>
-          </tr>
-          <tr>
-            <td class="td-name">CEA del Sur</td>
-            <td class="td-price">$1.300.000</td>
-          </tr>
-          <tr>
-            <td class="td-name">Pases.com San Pedro</td>
-            <td class="td-price">$1.600.000</td>
+            <td class="td-name">Plataforma de Oportunidades – Fase 1
+              <span class="td-sub">Panel de administración, página de ventas y sistema de pagos</span>
+            </td>
+            <td class="td-price">$6.000.000</td>
           </tr>
         </tbody>
       </table>
       <div class="summary-total">
-        <span class="total-label">Total mensual</span>
+        <span class="total-label">Total Fase 1</span>
         <div>
-          <span class="total-amount">$4.200.000</span>
-          <span class="total-currency">COP / mes</span>
+          <span class="total-amount">$6.000.000</span>
+          <span class="total-currency">COP · pago único</span>
         </div>
       </div>
     </div>
 
     <div class="note-box">
-      <span style="font-size:16px;flex-shrink:0;">⚠️</span>
-      <p><strong>Nota:</strong> El presupuesto de pauta publicitaria (Meta Ads, TikTok Ads) <strong>no está incluido</strong> en este valor. Se define por separado.</p>
+      <span style="font-size:17px;flex-shrink:0;">⚠️</span>
+      <p><strong>Importante:</strong> este valor no incluye el hosting (el servicio que mantiene tu página funcionando) ni el dominio. Eso lo contratas y pagas tú directamente — más abajo te dejamos las opciones.</p>
     </div>
   </div>
 </section>
 
 <!-- ══════════════════════════════════════════
-     PÁGINA WEB (ADD-ON)
+     PASARELA DE PAGOS
 ══════════════════════════════════════════ -->
-<section class="alt">
-  <div class="blob" style="width:400px;height:400px;background:radial-gradient(circle,rgba(0,212,255,0.08) 0%,transparent 65%);bottom:-80px;right:-80px;filter:blur(60px);"></div>
+<section>
+  <div class="blob" style="width:500px;height:400px;background:radial-gradient(circle,rgba(161,0,255,0.08) 0%,transparent 65%);top:0;right:-150px;filter:blur(70px);"></div>
   <div class="container" style="position:relative;z-index:1;">
     <div class="section-header">
-      <h2 class="section-title">Servicio adicional:<br /><span class="gradient">Página web</span></h2>
-      <p class="section-sub">Además del marketing mensual, podemos crear una página web profesional para cada escuela.</p>
+      <h2 class="section-title">¿Con quién vas a cobrar?<br /><span class="gradient">Elige tu pasarela de pagos</span></h2>
+      <p class="section-sub">Una pasarela de pagos es el servicio que recibe el dinero cuando tu cliente paga en línea y luego te lo transfiere a tu cuenta. Te dejamos las opciones más confiables en Colombia, explicadas en simple, para que elijas la que más te convenga.</p>
+    </div>
+
+    <!-- Wompi - recomendada -->
+    <div class="web-card featured">
+      <div class="web-inner">
+        <div>
+          <span class="web-badge">⭐ Nuestra recomendación</span>
+          <div class="web-title">Wompi (Bancolombia)</div>
+          <p class="web-desc">Tiene la comisión más baja del mercado para pagos por PSE (transferencia desde el banco), tú mismo la activas en pocos minutos sin depender de nadie más, y al estar respaldada por Bancolombia es muy difícil que te bloqueen el dinero una vez tu cuenta ya está activa.</p>
+          <ul class="services-list" style="margin-top:22px;">
+            <li><span class="check">✓</span> Cobra entre 1,5% y 2,69% por venta, según cómo te paguen (Nequi/Bancolombia, tarjeta o PSE)</li>
+            <li><span class="check">✓</span> La comisión de PSE más barata del mercado colombiano</li>
+            <li><span class="check">✓</span> Te registras tú mismo, activación rápida y sin trámites largos</li>
+            <li><span class="check">✓</span> Riesgo bajo de que te bloqueen o congelen el dinero</li>
+          </ul>
+        </div>
+        <div class="web-pricing">
+          <div class="web-per">Comisión desde</div>
+          <div class="web-price">1,5%</div>
+          <div class="web-unit">+ IVA, pagando con Nequi o Bancolombia</div>
+          <hr class="web-divider" />
+          <div class="web-total-label">Pagando por PSE</div>
+          <div class="web-total">2,69%</div>
+          <div class="web-unit" style="margin-top:5px;">la más barata del mercado</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="height:28px;"></div>
+
+    <div class="summary-wrap">
+      <table class="summary-table">
+        <thead>
+          <tr>
+            <th>Otras opciones</th>
+            <th>Riesgo de que congelen tu dinero</th>
+            <th style="text-align:right">Comisión aproximada</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="td-name">ePayco
+              <span class="td-sub">Buena opción, pero revisa las tarifas si vendes paquetes baratos: en pagos por PSE menores a $60.000 cobra $2.000 + IVA fijo adicional.</span>
+            </td>
+            <td style="font-size:15px;color:var(--muted);">Medio</td>
+            <td class="td-price">2,68% – 3,29%</td>
+          </tr>
+          <tr>
+            <td class="td-name">Mercado Pago
+              <span class="td-sub">La más rápida de activar y con el mejor soporte, pero es la que más reportes tiene de congelar fondos sin aviso. Recomendada solo como respaldo, no como principal.</span>
+            </td>
+            <td style="font-size:15px;color:#e8907a;">Alto ⚠️</td>
+            <td class="td-price">2,79% – 3,29%</td>
+          </tr>
+          <tr>
+            <td class="td-name">Bold
+              <span class="td-sub">Opción válida y de bajo riesgo, pero no publican tarifa fija: hay que pedirles cotización directa. Es una empresa más pequeña que las anteriores.</span>
+            </td>
+            <td style="font-size:15px;color:var(--muted);">Bajo-medio</td>
+            <td class="td-price">A cotizar</td>
+          </tr>
+          <tr>
+            <td class="td-name">PayU
+              <span class="td-sub">Solo vale la pena considerarla más adelante, si el volumen de ventas crece y quieres negociar una tarifa especial.</span>
+            </td>
+            <td style="font-size:15px;color:var(--muted);">Medio</td>
+            <td class="td-price">~2,99%</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note-box">
+      <span style="font-size:17px;flex-shrink:0;">ℹ️</span>
+      <p>Todas las comisiones son aproximadas, se suman a un valor fijo por transacción y pueden cambiar sin previo aviso. Antes de decidir es normal confirmar las tarifas actuales directamente con la pasarela elegida.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     DOMINIO (A CARGO DEL CLIENTE)
+══════════════════════════════════════════ -->
+<section class="alt">
+  <div class="blob" style="width:450px;height:450px;background:radial-gradient(circle,rgba(161,0,255,0.08) 0%,transparent 65%);top:-100px;right:-150px;filter:blur(70px);"></div>
+  <div class="container" style="position:relative;z-index:1;">
+    <div class="section-header">
+      <h2 class="section-title">Tu dirección web,<br /><span class="gradient">el dominio</span></h2>
+      <p class="section-sub">El dominio es el nombre con el que tus clientes van a encontrar tu página en internet (por ejemplo, miplataforma.com). No está incluido en el precio de la Fase 1.</p>
     </div>
 
     <div class="web-card">
-      <div class="web-inner">
+      <div class="web-inner" style="grid-template-columns:1fr;">
         <div>
-          <div class="web-title">Página web moderna para cada escuela</div>
-          <p class="web-desc">Un sitio web rápido, bien diseñado y fácil de encontrar en Google. Presentación de servicios, formulario de contacto y todo lo que el cliente necesita para decidirse.</p>
-        </div>
-        <div class="web-pricing">
-          <div class="web-per">Por escuela</div>
-          <div class="web-price">$800.000</div>
-          <div class="web-unit">COP</div>
-          <hr class="web-divider" />
-          <div class="web-total-label">Las 3 escuelas</div>
-          <div class="web-total">$2.400.000</div>
-          <div class="web-unit" style="margin-top:4px;">COP</div>
+          <div class="web-title">Cuéntanos qué dominio te gustaría</div>
+          <p class="web-desc">Dinos el nombre que quieres usar (por ejemplo: plataformadeoportunidades.com) y revisamos si está disponible para registrarlo. Si el nombre que quieres ya está ocupado, te ayudamos a buscar una buena alternativa.</p>
         </div>
       </div>
+    </div>
+
+    <div class="note-box">
+      <span style="font-size:17px;flex-shrink:0;">⚠️</span>
+      <p><strong>Importante:</strong> el dominio no está incluido en el valor de la Fase 1. El registro y la renovación anual corren por tu cuenta, una vez decidas y confirmemos el nombre disponible.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     HOSTING (A CARGO DEL CLIENTE)
+══════════════════════════════════════════ -->
+<section>
+  <div class="blob" style="width:400px;height:400px;background:radial-gradient(circle,rgba(0,212,255,0.08) 0%,transparent 65%);bottom:-80px;right:-80px;filter:blur(60px);"></div>
+  <div class="container" style="position:relative;z-index:1;">
+    <div class="section-header">
+      <h2 class="section-title">Hosting,<br /><span class="gradient">a cargo tuyo</span></h2>
+      <p class="section-sub">El hosting es el servicio que mantiene tu página funcionando y disponible todo el tiempo. La Fase 1 no lo incluye — te dejamos como referencia los planes de Cloudflare, un proveedor confiable y usado en todo el mundo.</p>
+    </div>
+
+    <div class="summary-wrap">
+      <table class="summary-table">
+        <thead>
+          <tr>
+            <th>Plan</th>
+            <th>Qué te da</th>
+            <th style="text-align:right">Precio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="td-name">Free</td>
+            <td style="font-size:15px;color:var(--muted);">Protección básica contra ataques, tu página carga rápido y tiene el candado de seguridad (https)</td>
+            <td class="td-price">US$0/mes</td>
+          </tr>
+          <tr>
+            <td class="td-name">Pro</td>
+            <td style="font-size:15px;color:var(--muted);">Todo lo del plan Free, además de que las fotos de tu página cargan más rápido</td>
+            <td class="td-price">US$20/mes</td>
+          </tr>
+          <tr>
+            <td class="td-name">Business</td>
+            <td style="font-size:15px;color:var(--muted);">Todo lo del plan Pro, además de mayor seguridad para los pagos con tarjeta y garantía de que tu página esté siempre disponible</td>
+            <td class="td-price">US$200/mes</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note-box">
+      <span style="font-size:17px;flex-shrink:0;">ℹ️</span>
+      <p><strong>Recomendación:</strong> como tu página va a recibir pagos, lo mínimo recomendable es el plan Pro. Los precios están en dólares porque Cloudflare cobra directamente en esa moneda, con pago anual; pagando mes a mes cuesta un poco más. Estos valores son de cloudflare.com y pueden cambiar.</p>
     </div>
   </div>
 </section>
@@ -592,14 +739,14 @@
 <!-- ══════════════════════════════════════════
      CIERRE
 ══════════════════════════════════════════ -->
-<section>
+<section class="alt">
   <div class="blob" style="width:600px;height:400px;background:radial-gradient(ellipse,rgba(161,0,255,0.1) 0%,transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%);filter:blur(70px);"></div>
   <div class="container" style="position:relative;z-index:1;">
     <div class="closing">
       <div class="blob" style="width:400px;height:300px;background:radial-gradient(circle,rgba(161,0,255,0.1) 0%,transparent 70%);top:-100px;left:50%;transform:translateX(-50%);filter:blur(50px);"></div>
-      <p class="closing-title" style="position:relative;z-index:1;">Listos para empezar</p>
+      <p class="closing-title" style="position:relative;z-index:1;">Listos para lanzar tu plataforma</p>
       <p class="closing-text" style="position:relative;z-index:1;">
-        Queremos ser el aliado digital de cada escuela. <strong>Más clientes, más presencia, más resultados</strong>, mes a mes.
+        Con la Fase 1 lista vas a tener todo listo para que tus clientes compren sus números en línea, paguen fácil y seguro, y <strong>el que más compre reciba su premio.</strong>
       </p>
     </div>
   </div>
@@ -608,7 +755,7 @@
 <!-- Footer -->
 <footer>
   <div class="footer-logo"><span class="logo-dot"></span>Conectux</div>
-  <p class="footer-copy">Propuesta confidencial · Mayo 2026 · conectux.com</p>
+  <p class="footer-copy">Propuesta confidencial · Agosto 2026 · conectux.com</p>
 </footer>
 
 </body>
