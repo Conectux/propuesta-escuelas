@@ -554,14 +554,21 @@
             <td class="td-name">Plataforma de Oportunidades – Fase 1
               <span class="td-sub">Panel de administración, página de ventas y sistema de pagos</span>
             </td>
-            <td class="td-price">$6.000.000</td>
+            <td class="td-price">
+              <div style="font-size:22px;font-weight:700;color:rgba(200,200,220,0.55);text-decoration:line-through;margin-bottom:4px;-webkit-text-fill-color:rgba(200,200,220,0.55);">$9.500.000</div>
+              <span style="font-size:20px;">$7.500.000</span>
+            </td>
           </tr>
         </tbody>
       </table>
       <div class="summary-total">
         <span class="total-label">Total Fase 1</span>
-        <div>
-          <span class="total-amount">$6.000.000</span>
+        <div style="text-align:right;">
+          <div style="display:flex;align-items:baseline;gap:10px;justify-content:flex-end;margin-bottom:4px;">
+            <span style="font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);">Precio normal</span>
+            <span style="font-size:1.8rem;font-weight:900;color:rgba(200,200,220,0.5);text-decoration:line-through;letter-spacing:-1px;">$9.500.000</span>
+          </div>
+          <span class="total-amount">$7.500.000</span>
           <span class="total-currency">COP · pago único</span>
         </div>
       </div>
@@ -690,9 +697,56 @@
 </section>
 
 <!-- ══════════════════════════════════════════
-     HOSTING (A CARGO DEL CLIENTE)
+     SISTEMA DE CORREOS (A CARGO DEL CLIENTE)
 ══════════════════════════════════════════ -->
 <section>
+  <div class="blob" style="width:450px;height:450px;background:radial-gradient(circle,rgba(0,212,255,0.08) 0%,transparent 65%);top:-100px;left:-150px;filter:blur(70px);"></div>
+  <div class="container" style="position:relative;z-index:1;">
+    <div class="section-header">
+      <h2 class="section-title">Correos<br /><span class="gradient">automáticos</span></h2>
+      <p class="section-sub">Son los correos que confirman una compra, avisan cuando se acredita un pago o anuncian al ganador. No están incluidos en el precio de la Fase 1 — funcionan con un servicio externo que se paga aparte, según cuántos correos envíes al mes. Recomendamos Resend, uno de los más confiables del mercado.</p>
+    </div>
+
+    <div class="summary-wrap">
+      <table class="summary-table">
+        <thead>
+          <tr>
+            <th>Plan</th>
+            <th>Qué te da</th>
+            <th style="text-align:right">Precio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="td-name">Free</td>
+            <td style="font-size:15px;color:var(--muted);">Hasta 3.000 correos al mes, con un máximo de 100 correos por día</td>
+            <td class="td-price">US$0/mes</td>
+          </tr>
+          <tr>
+            <td class="td-name">Pro</td>
+            <td style="font-size:15px;color:var(--muted);">Hasta 50.000 correos al mes, sin límite diario</td>
+            <td class="td-price">US$20/mes</td>
+          </tr>
+          <tr>
+            <td class="td-name">Pro 100k</td>
+            <td style="font-size:15px;color:var(--muted);">Hasta 100.000 correos al mes, sin límite diario</td>
+            <td class="td-price">US$35/mes</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="note-box">
+      <span style="font-size:17px;flex-shrink:0;">ℹ️</span>
+      <p><strong>Recomendación:</strong> el plan gratuito puede alcanzar al principio, pero tiene un límite de 100 correos por día — si un día se venden muchos números de golpe (por ejemplo cerca del cierre de una rifa), ese límite se puede quedar corto. Por eso sugerimos el plan Pro de US$20/mes desde el lanzamiento. Precios en dólares porque el proveedor cobra directamente en esa moneda, tomados de resend.com y sujetos a cambios.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════
+     HOSTING (A CARGO DEL CLIENTE)
+══════════════════════════════════════════ -->
+<section class="alt">
   <div class="blob" style="width:400px;height:400px;background:radial-gradient(circle,rgba(0,212,255,0.08) 0%,transparent 65%);bottom:-80px;right:-80px;filter:blur(60px);"></div>
   <div class="container" style="position:relative;z-index:1;">
     <div class="section-header">
@@ -739,7 +793,7 @@
 <!-- ══════════════════════════════════════════
      CIERRE
 ══════════════════════════════════════════ -->
-<section class="alt">
+<section>
   <div class="blob" style="width:600px;height:400px;background:radial-gradient(ellipse,rgba(161,0,255,0.1) 0%,transparent 70%);top:50%;left:50%;transform:translate(-50%,-50%);filter:blur(70px);"></div>
   <div class="container" style="position:relative;z-index:1;">
     <div class="closing">
